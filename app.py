@@ -13,11 +13,13 @@ st.set_page_config(
     layout="wide"
 )
 
-# --------------------------------
 # LOAD EXCEL DATA
-# --------------------------------
 
-file_path = r"C:\Users\nathu\Downloads\EduPro Online Platform.xlsx"
+import os
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+file_path = os.path.join(BASE_DIR, "EduPro Online Platform.xlsx")
 
 @st.cache_data
 def load_data(path):
